@@ -1,5 +1,3 @@
-# MonoGame.Extended Roadmap
-
 The following roadmap is a list of features I'd like to work towards with the MonoGame.Extended library. Items in **bold** are already supported.
 
 ## Supported Platforms
