@@ -10,10 +10,12 @@ Next, clone down the copy of Monogame that you want to generate a PCL for from g
 
 After you have cloned the repository, follow the Monogame build instructions and use Protobuild to generate the Windows set of .sln files and .csproj files. Open up the solution, then compile it, specifically the WindowsGL binary.
 
-Finally, you need a copy of @Ark-kun's [Piranha tool, which "chews" binaries to make them into PCLs](https://github.com/Ark-kun/Piranha). Download a copy of his repository from Github, then build it. Take the built executable and drop it and assorted files into a folder inside of your copy of the Monogame source. This should be located at `ThirdParty/Piranha`, and an example can be seen [in my fork of Monogame in the PCL_v3.4 branch](https://github.com/WardBenjamin/MonoGame/tree/PCL_v3.4/ThirdParty/Piranha).
+Finally, you need a copy of @Ark-kun's [Piranha tool, which "chews" binaries to make them into PCLs](https://github.com/Ark-kun/Piranha). Download a copy of his repository from Github, then build it. Take the built executable and drop it and assorted files into a folder inside of your copy of the Monogame source. This should be located at `ThirdParty/Piranha`, and an example can be seen [in @WardBenjamin's fork of Monogame in the PCL_v3.4 branch](https://github.com/WardBenjamin/MonoGame/tree/PCL_v3.4/ThirdParty/Piranha).
 
 Next, add either the [GenerateMonoGamePCL.cmd](https://raw.githubusercontent.com/WardBenjamin/MonoGame/PCL_v3.4/ThirdParty/Piranha/GenerateMonoGamePCL.cmd) or [GenerateMonoGamePCL.sh](https://raw.githubusercontent.com/WardBenjamin/MonoGame/PCL_v3.4/ThirdParty/Piranha/GenerateMonoGamePCL.sh) script to the same folder that you added the Piranha binary to. You can also run the script inside of those files directly from command line.
 
 The last step is to run this script. After it has completed, you should have a working PCL binary. I tested the v3.4 version that I made against the WindowsGL and Linux versions of Monogame.
 
-If you want to download an example, or to quickly generate a Monogame 3.4 PCL, I have a branch set up for that on Github, in my fork of Monogame. All of my code should be able to be found in [my PCL_v3.4 branch](https://github.com/WardBenjamin/MonoGame/tree/PCL_v3.4).
+If you want to download an example, or to quickly generate a Monogame 3.4 PCL, I have a branch set up for that on Github, in my fork of Monogame. All of my code should be able to be found in [@WardBenjamin's PCL_v3.4 branch](https://github.com/WardBenjamin/MonoGame/tree/PCL_v3.4).
+
+Once Monogame 3.5 is released, these instructions should be updated, as well as the PCL branches.
