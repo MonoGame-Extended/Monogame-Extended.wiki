@@ -1,3 +1,7 @@
-Welcome to the MonoGame.Extended wiki!
+## Getting Started
 
-[MonoGame.Extended Roadmap](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-Roadmap)
+- [How to install MonoGame.Extended](How-to-install-MonoGame.Extended)
+
+## Development
+- [MonoGame.Extended Roadmap](MonoGame.Extended-Roadmap)
+- [How to build the MonoGame PCL](How-to-build-the-MonoGame-PCL)
