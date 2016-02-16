@@ -6,6 +6,8 @@ In theory, the library already supports all platforms because it is a PCL but we
 
  - **WindowsGL**
  - WindowsDX 
+ - MacOS
+ - Linux
  - Android
  - iOS
 
