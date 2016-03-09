@@ -4,6 +4,8 @@ The library is distributed as a [NuGet package](https://www.nuget.org) and can b
 
 	Install-Package MonoGame.Extended
 
+Note that [MonoGame will need to be installed](http://www.monogame.net/downloads/) to properly use MonoGame.Extended in your game project.
+
 ## Referencing the Pipeline extension
 	
 The package comes with 2 DLLs:
