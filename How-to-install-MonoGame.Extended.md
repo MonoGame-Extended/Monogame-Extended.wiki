@@ -1,6 +1,6 @@
-MonoGame.Extended is a portable class library (PCL) designed to be referenced from any MonoGame project to add extensions and classes for making games.
+MonoGame.Extended is a [portable class library](https://msdn.microsoft.com/en-us/library/gg597391) (PCL) designed to be referenced from any MonoGame project to add common extensions and classes for making games more awesome.
 
-The library is distributed as a NuGet package and can be installed using the NuGet Package Manager in Visual Studio or by running the following command in the [Package Manager Console](http://docs.nuget.org/consume/package-manager-console).
+The library is distributed as a [NuGet package](https://www.nuget.org) and can be installed using the NuGet Package Manager in [Visual Studio](https://www.visualstudio.com), [Xamarin Studio](https://xamarin.com/studio), or [MonoDevelop](http://www.monodevelop.com). MonoGame.Extended can also be installed by running the following command in the [Package Manager Console](http://docs.nuget.org/consume/package-manager-console).
 
 	Install-Package MonoGame.Extended
 
@@ -11,7 +11,7 @@ The package comes with 2 DLLs:
  - MonoGame.Extended.dll
  - MonoGame.Extedded.Content.Pipeline.dll
  
-The `MonoGame.Extended.dll` is referenced by your Game project automatically, but the `MonoGame.Extended.Content.Pipeline.dll` is intended to be used with the [MonoGame Pipeline tool](http://www.monogame.net/documentation/?page=Pipeline). To reference the DLL in the Pipeline tool you'll need to edit your `Content.mgcb` file.
+The `MonoGame.Extended.dll` is referenced by your game project automatically, but the `MonoGame.Extended.Content.Pipeline.dll` is intended to be used with the [MonoGame Pipeline tool](http://www.monogame.net/documentation/?page=Pipeline). To reference the DLL in the Pipeline tool you'll need to edit your `Content.mgcb` file.
 
 #### Using the MonoGame Pipeline GUI
 
