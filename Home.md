@@ -10,11 +10,13 @@
  - If you notice some missing or out of date information, add it. This is the next simplest way to contribute.
  - If there's something completely missing, write a stub page. It's a start.
  - If you want to go a step further, write a tutorial or a whole new page.
+ - If you have any trouble editing the wiki, please [tell somebody](Community-and-Support).
  - Remember, it's a wiki. Edit it if you can improve it.
 
 ## Getting Started with MonoGame.Extended
 - [About MonoGame.Extended](About-MonoGame.Extended)
 - [How to install MonoGame.Extended](How-to-install-MonoGame.Extended)
+- [Community and Support](Community-and-Support)
 
 ## Tutorials
 - [BitmapFonts using the BMFont tool](BitmapFonts-using-the-BMFont-tool)
