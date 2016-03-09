@@ -13,6 +13,7 @@
  - Remember, it's a wiki. Edit it if you can improve it.
 
 ## Getting Started with MonoGame.Extended
+- [About MonoGame.Extended](About-MonoGame.Extended)
 - [How to install MonoGame.Extended](How-to-install-MonoGame.Extended)
 
 ## Tutorials
