@@ -1,3 +1,7 @@
+This guide is about building the MonoGame PCL found in the [Dependencies folder](https://github.com/craftworkgames/MonoGame.Extended/tree/develop/Dependencies) of the project.
+
+**Note**: This is NOT a guide about building MonoGame.Extended from source. You won't need this guide unless you're trying to update the dependencies.
+
 One of the challenges with using MonoGame is getting your project set up so that you can separate platform-specific and platform-independent code. One way, which we are using with MonoGame.Extended since all of our code is completely cross-platform, is to compile against a PCL binary rather than a traditional binary, then substituting the traditional, platform-specific version of MonoGame later. A PCL, or Portable Class Library, is compiled through a certain set of tools provided by Microsoft (nominally for Visual Studio, but available for other IDEs such as Xamarin on Windows, and for other platforms through Mono).
 
 With MonoGame, making a PCL isn't so easy since a large amount of platform-specific code is mixed in with other code, so you can't (at the moment) make a PCL of MonoGame directly. There are a few other issues as well, but I won't go into those. The solution to this is to use a tool to scrape all of the platform-specific implementation details from, in this case, MonoGame.WindowsGL. Simon Jackson (aka @DDReaper) originally chose the WindowsGL version of MonoGame because it is the most tested version at this moment, among other reasons.
