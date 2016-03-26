@@ -1,6 +1,7 @@
 To use a pooled object:
-1. Request a free pooled object; `Pool.Create()`. This calls `IPoolable.Initialize(delegate)`, passing the internal `Pool.Return` method to the `IPoolable` through the delegate.
-2. Release it; `IPoolable.Return()`. It's up the IPoolable to call the return delegate, if available. It should return false if the delegate has already been used.
+
+ 1. Request a free pooled object; `Pool.Create()`. This calls `IPoolable.Initialize(delegate)`, passing the internal `Pool.Return` method to the `IPoolable` through the delegate.
+ 2. Release it; `IPoolable.Return()`. It's up the IPoolable to call the return delegate, if available. It should return false if the delegate has already been used.
 
 ```
         private class TestPoolable : IPoolable
