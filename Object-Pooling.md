@@ -1,3 +1,5 @@
+Object pooling is an optimization pattern. It's used to improve performance by re-using objects instead of allocating memory for objects and letting the garbage collector deal with freeing that memory.
+
 To use a pooled object:
 
  1. Request a free pooled object; `Pool.Create()`. This calls `IPoolable.Initialize(delegate)`, passing the internal `Pool.Return` method to the `IPoolable` through the delegate.
