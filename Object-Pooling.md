@@ -1,4 +1,4 @@
-Object pooling is an optimization pattern. It's used to improve performance by re-using objects instead of allocating memory for objects and letting the garbage collector deal with freeing that memory.
+Object pooling is an optimization pattern. It's used to improve performance by re-using objects instead of allocating memory for them. The primary concern in C# is not memory fragmentation but avoiding to have the garbage collector re-claim unused memory when ever it wants during game play. Nothing is worse than having lag for the player during a battle scene or intensive game play action.
 
 To use a pooled object:
 
