@@ -37,15 +37,13 @@ private class MyPoolable: IPoolable
     public void Return() 
     {
         // check if this instance has already been returned
-        if (_returnAction == null) 
+        if (!_returnAction == null) 
         {
-            // failed to return to pool; already returned
-            return;
+            // not yet returned, return it now
+            _returnAction.Invoke(this);
+            // set the delegate instance reference to null, so we don't accidentally return it again
+            _returnAction = null;
         }
-        // not yet returned, return it now
-        _returnAction.Invoke(this);
-        // set the delegate to null, so we don't accidentally return it again
-        _returnAction = null;
     }
 }
 ```
