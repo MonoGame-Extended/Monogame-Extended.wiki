@@ -28,28 +28,24 @@ private class MyPoolable: IPoolable
 {
     private ReturnToPoolDelegate _returnAction;
 
-    ...
-
     void IPoolable.Initialize(ReturnToPoolDelegate returnAction) 
     {
         // copy the instance reference of the return function so we can call it later
         _returnAction = returnAction;
     }
 
-    public bool Return() 
+    public void Return() 
     {
         // check if this instance has already been returned
         if (_returnAction == null) 
         {
             // failed to return to pool; already returned
-            return false;
+            return;
         }
         // not yet returned, return it now
         _returnAction.Invoke(this);
         // set the delegate to null, so we don't accidentally return it again
         _returnAction = null;
-        return true;
     }
-  ...
 }
 ```
