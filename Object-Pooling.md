@@ -11,7 +11,7 @@ The first parameter is the capacity of the pool; the maximum number of object in
 
 * Request a free pooled object.
 ```
-var myPoolable = Pool.Request();
+var myPoolable = pool.Request();
 ```
 This calls `IPoolable.Initialize(delegate)`, passing the internal `Pool.Return` method to the `IPoolable` through the delegate.
 
