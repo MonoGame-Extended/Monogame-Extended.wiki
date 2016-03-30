@@ -24,7 +24,7 @@ myPoolable.Return();
 Here is an example of an `IPoolable` object.
 
 ```
-private class TestPoolable: IPoolable 
+private class MyPoolable: IPoolable 
 {
     private ReturnToPoolDelegate _returnAction;
 
