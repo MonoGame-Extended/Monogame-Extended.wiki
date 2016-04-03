@@ -1,12 +1,12 @@
 Ideally building from source should be as straightforward as possible. Everything should build right out of the repository. However, there are some external factors that can sometimes make things more difficult.
 
 MonoGame.Extended uses a few newish technologies:
- - The latest [MonoGame 3.5 **development build**](http://teamcity.monogame.net/repository/download/MonoGame_PackagingWindows/latest.lastSuccessful/MonoGameSetup.exe?guest=1).
+ - [MonoGame 3.5](http://www.monogame.net/downloads/).
  - C# 6.0 and Portable Class Library support in your IDE.
  - .NET Framework 4.5 or equivalent (Mono).
  - An up to date NuGet package manager
 
-If you're building on Windows I highly recommend using [Visual Studio 2015](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) because supports all of the above out of the box.
+If you're building on Windows I highly recommend using [Visual Studio 2015](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) because it supports all of the above out of the box.
 
 There's not much more to it than that. Download the source using you're favorite git client and build.
 
