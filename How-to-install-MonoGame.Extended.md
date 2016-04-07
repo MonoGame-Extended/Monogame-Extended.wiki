@@ -11,7 +11,7 @@ Note that [MonoGame will need to be installed](http://www.monogame.net/downloads
 The package comes with 2 DLLs:
 
  - MonoGame.Extended.dll
- - MonoGame.Extedded.Content.Pipeline.dll
+ - MonoGame.Extended.Content.Pipeline.dll
  
 The `MonoGame.Extended.dll` is referenced by your game project automatically, but the `MonoGame.Extended.Content.Pipeline.dll` is intended to be used with the [MonoGame Pipeline tool](http://www.monogame.net/documentation/?page=Pipeline). To reference the DLL in the Pipeline tool you'll need to edit your `Content.mgcb` file.
 
