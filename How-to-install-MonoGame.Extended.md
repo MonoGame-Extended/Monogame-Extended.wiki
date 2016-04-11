@@ -4,7 +4,7 @@ The library is distributed as a [NuGet package](https://www.nuget.org) and can b
 
 	Install-Package MonoGame.Extended
 
-Note that [MonoGame will need to be installed](http://www.monogame.net/downloads/) to properly use MonoGame.Extended in your game project.
+Note that [MonoGame 3.5 will need to be installed](http://www.monogame.net/downloads/) to properly use MonoGame.Extended in your game project.
 
 ## Referencing the Pipeline extension
 	
@@ -23,9 +23,7 @@ To add the reference using the Pipeline GUI tool follow these steps:
  2. In the properties window, modify the **References** property.
  3. Find and add the `MonoGame.Extended.Content.Pipeline.dll`. It's usually located in the **packages** folder of your project.
 
-![MonoGame Pipeline Add References](http://dylanwilson.net/images/pipeline-add-references.png)
-
-**Note:** The user interface has changed a little between MonoGame versions. The screenshot above is from MonoGame 3.4. The dialog is a little easier to use in MonoGame 3.5.
+![MonoGame Pipeline Add References](https://dl.dropboxusercontent.com/u/82020056/MonoGame.Extended/how-to-add-content-pipeline-reference.png)
  
 #### Using a text editor
 
@@ -34,7 +32,7 @@ An alternative way to add the reference is by manually editing the `Content.mgcb
 ```
 #-------------------------------- References --------------------------------#
 
-/reference:..\..\packages\MonoGame.Extended.0.4.64\lib\MonoGame.Extended.Content.Pipeline.dll
+/reference:..\..\packages\MonoGame.Extended.0.5.149\lib\MonoGame.Extended.Content.Pipeline.dll
 ```
 
 **Remember:** The `MonoGame.Extended.dll` and the `MonoGame.Extended.Content.Pipeline.dll` come as a pair. Always make sure the version referenced by your game matches the version referenced by the Pipeline tool.
