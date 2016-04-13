@@ -27,23 +27,23 @@ private readonly ViewportAdapter
 ## Constructor Detail
 
 <a name="constructorDetail"></a>
-**public Camera2D(GraphicsDevice graphicsDevice)**
-```C#
-_viewportAdapter = viewportAdapter;
+**public Camera2D(GraphicsDevice graphicsDevice)**  
+Description here.
 
-Rotation = 0;
-Zoom = 1;
-Origin = new Vector2(viewportAdapter.VirtualWidth / 2f, viewportAdapter.VirtualHeight / 2f);
-Position = Vector2.Zero;
-```  
+Parameters  
+* graphicsDevice - Description here.
 
 ## Method Detail
 
 <a name="moveDetail"></a>
-**public void Move(Vector2 direction)**
-```C#
-Position += Vector2.Transform(direction, Matrix.CreateRotationZ(-Rotation));
-```
+**public void Move(Vector2 direction)**  
+Moves the camera to a new position.
+
+Parameters
+* direction - The Vector2 that will become the new [Position](#positionDetail) of the camera.
+
+[Usage](#moveUsage)
+
 ## Tutorial
 
 The purpose of the camera is to create a transformation matrix that changes the way at sprite batch is rendered.
@@ -80,6 +80,7 @@ A [transformation matrix](https://msdn.microsoft.com/en-us/library/ff433701.aspx
 In other words, we use the camera to transform the way a batch of sprites is rendered to the screen without actually modifying their positions, rotations or scales directly. This creates the effect of having a camera looking at your scene that can move, rotate and zoom in and out.
 
 Once you've got a camera instance in your game you'll probably want to move it around in the `Update` method somehow. For example, you could move the camera's position with the arrow keys.
+<a name="moveUsage"></a>
 ```C#
         protected override void Update(GameTime gameTime)
         {
