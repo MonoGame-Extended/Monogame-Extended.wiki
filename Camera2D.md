@@ -1,3 +1,5 @@
+# Camera2D Class
+
 The purpose of the camera is to create a transformation matrix that changes the way at sprite batch is rendered.
 
 To create a camera initialize an instance of it using one of the constructor overloads. It's recommended that you used a viewport adapter to scale the screen but you don't have too.
@@ -47,3 +49,8 @@ Last but not least, there'll be times when you want to convert from screen coord
     var mouseState = Mouse.GetState();
     _worldPosition = _camera.ScreenToWorld(new Vector2(mouseState.X, mouseState.Y));
 
+# Further Reading
+
+[Transformation Matrix on MSDN](https://msdn.microsoft.com/en-us/library/ff433701.aspx)  
+[Matrix Basics](https://stevehazen.wordpress.com/2010/02/15/matrix-basics-how-to-step-away-from-storing-an-orientation-as-3-angles/)
+[//]: # (TODO: Links to other Extended wiki pages such as BoxingViewportAdapter)
