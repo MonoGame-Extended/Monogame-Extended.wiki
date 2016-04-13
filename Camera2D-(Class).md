@@ -1,6 +1,6 @@
 # Camera2D Class
 
->[MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace)).Camera2D  
+>**Namespace:** [MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace))  
 **Inheritance:** Camera2D > Object  
 **Implements:** IMovable, IRotatable  
 [Members](#members)  
