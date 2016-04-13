@@ -6,8 +6,8 @@
 
 ## Members
 
-[_viewportAdapter](#_viewportAdapter) : ViewportAdapter
-
+[_viewportAdapter](#_viewportAdapter) : ViewportAdapter  
+<sub>Descriptive text here</sub>
 ## Methods
 
 public Camera2D()
@@ -17,8 +17,9 @@ public Camera2D()
 <a name="_viewportAdapter"></a>
 **_viewportAdapter**  
 ```C#
-private readonly ViewportAdapter
-```
+private readonly ViewportAdapter  
+```  
+<sub>Detailed details here about the member.</sub>
 ## Constructor Detail
 
 ## Method Detail
