@@ -3,7 +3,7 @@
 >[MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace)).Camera2D  
 **Inheritance:** Camera2D > Object  
 **Implements:** IMovable, IRotatable
-
+[Methods](#methods)
 ## Members
 
 [_viewportAdapter](#_viewportAdapterDetail) : ViewportAdapter  
