@@ -2,14 +2,15 @@
 
 >[MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace)).Camera2D  
 **Inheritance:** Camera2D > Object  
-**Implements:** IMovable, IRotatable
+**Implements:** IMovable, IRotatable  
+[Members](#members)  
 [Methods](#methods)
 ## Members
 
 [_viewportAdapter](#_viewportAdapterDetail) : ViewportAdapter  
 <sub>Descriptive text here</sub>
 
-[Position](#positionDetail) : Vector2  
+[Position](#position) : Vector2  
 <sub>The position of the camera as a Vector2</sub>
 
 ## Methods
@@ -22,15 +23,13 @@
 
 ## Member Detail
 
-<a name="_viewportAdapterDetail"></a>
-**_viewportAdapter**  
+##### _viewportAdapter  
 ```C#
 private readonly ViewportAdapter  
 ```  
 <sub>Detailed details here about the member.</sub>
 
-<a name="positionDetail"></a>
-**Position**  
+##### Position  
 ```C#
 public Vector2 Position { get; set; }  
 ``` 
@@ -51,7 +50,7 @@ Parameters
 Moves the camera to a new position. (see [usage](#moveUsage))
 
 Parameters
-* direction - The Vector2 that will become the new [Position](#positionDetail) of the camera.
+* direction - The Vector2 that will become the new [Position](#position) of the camera.
 
 ## Tutorial
 
