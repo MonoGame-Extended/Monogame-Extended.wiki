@@ -10,8 +10,8 @@
 <sub>Descriptive text here</sub>
 ## Methods
 
-public Camera2D()
-
+[public Camera2D](#constructorDetail)(GraphicsDevice graphicsDevice)  
+<sub>Constructor</sub>
 ## Member Detail
 
 <a name="_viewportAdapter"></a>
@@ -21,6 +21,17 @@ private readonly ViewportAdapter
 ```  
 <sub>Detailed details here about the member.</sub>
 ## Constructor Detail
+
+<a name="constructorDetail"></a>
+[public Camera2D](GraphicsDevice graphicsDevice)
+```C#
+_viewportAdapter = viewportAdapter;
+
+Rotation = 0;
+Zoom = 1;
+Origin = new Vector2(viewportAdapter.VirtualWidth / 2f, viewportAdapter.VirtualHeight / 2f);
+Position = Vector2.Zero;
+```  
 
 ## Method Detail
 
