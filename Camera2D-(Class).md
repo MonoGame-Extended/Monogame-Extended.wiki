@@ -48,12 +48,10 @@ Parameters
 
 <a name="moveDetail"></a>
 **public void Move(Vector2 direction)**  
-Moves the camera to a new position.
+Moves the camera to a new position. (see [usage](#moveUsage))
 
 Parameters
 * direction - The Vector2 that will become the new [Position](#positionDetail) of the camera.
-
-[Usage](#moveUsage)
 
 ## Tutorial
 
