@@ -1,6 +1,28 @@
 # Camera2D Class
 
-[MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace)).Camera2D
+>[MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace)).Camera2D  
+**Inheritance:** Camera2D > Object  
+**Implements:** IMovable, IRotatable
+
+## Members
+
+[_viewportAdapter](#_viewportAdapter) : ViewportAdapter
+
+## Methods
+
+public Camera2D()
+
+## Member Detail
+
+<a name="_viewportAdapter"></a>
+**_viewportAdapter**  
+private readonly ViewportAdapter
+
+## Constructor Detail
+
+## Method Detail
+
+## Tutorial
 
 The purpose of the camera is to create a transformation matrix that changes the way at sprite batch is rendered.
 
