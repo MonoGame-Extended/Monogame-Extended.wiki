@@ -26,4 +26,8 @@ MonoGame.Extended.Content.Pipeline.Tests
 
 # All Classes
 
-[Camera2D](https://github.com/craftworkgames/MonoGame.Extended/wiki/Camera2D)
+| Class  | Namespace  | Description  |
+|---|---|---|
+| [Camera2D](https://github.com/craftworkgames/MonoGame.Extended/wiki/Camera2D-(Class))  | [MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace)) |  The purpose of the camera is to create a transformation matrix that changes the way at sprite batch is rendered. |
+|   |   |   |
+|   |   |   |
