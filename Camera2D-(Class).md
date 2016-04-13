@@ -6,8 +6,12 @@
 
 ## Members
 
-[_viewportAdapter](#_viewportAdapter) : ViewportAdapter  
+[_viewportAdapter](#_viewportAdapterDetail) : ViewportAdapter  
 <sub>Descriptive text here</sub>
+
+[Position](#positionDetail) : Vector2  
+<sub>The position of the camera as a Vector2</sub>
+
 ## Methods
 
 [public Camera2D](#constructorDetail)(GraphicsDevice graphicsDevice)  
@@ -18,12 +22,19 @@
 
 ## Member Detail
 
-<a name="_viewportAdapter"></a>
+<a name="_viewportAdapterDetail"></a>
 **_viewportAdapter**  
 ```C#
 private readonly ViewportAdapter  
 ```  
 <sub>Detailed details here about the member.</sub>
+
+<a name="PositionDetail"></a>
+**Position**  
+```C#
+public Vector2 Position { get; set; }  
+``` 
+<sub>The position of the camera, used in matrix transformations.</sub>
 ## Constructor Detail
 
 <a name="constructorDetail"></a>
