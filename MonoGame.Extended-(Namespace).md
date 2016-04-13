@@ -1,3 +1,5 @@
+> Full documentation and namespaces [here](https://github.com/craftworkgames/MonoGame.Extended/wiki/Documentation).
+
 # MonoGame.Extended
 
 # Classes
