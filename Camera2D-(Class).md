@@ -12,6 +12,10 @@
 
 [public Camera2D](#constructorDetail)(GraphicsDevice graphicsDevice)  
 <sub>Constructor</sub>
+
+[public void Move](#moveDetail)(Vector2 direction)  
+<sub>Moves the camera</sub>
+
 ## Member Detail
 
 <a name="_viewportAdapter"></a>
@@ -23,7 +27,7 @@ private readonly ViewportAdapter
 ## Constructor Detail
 
 <a name="constructorDetail"></a>
-[public Camera2D](GraphicsDevice graphicsDevice)
+**public Camera2D(GraphicsDevice graphicsDevice)**
 ```C#
 _viewportAdapter = viewportAdapter;
 
@@ -35,6 +39,11 @@ Position = Vector2.Zero;
 
 ## Method Detail
 
+<a name="moveDetail"></a>
+**public void Move(Vector2 direction)**
+```C#
+Position += Vector2.Transform(direction, Matrix.CreateRotationZ(-Rotation));
+```
 ## Tutorial
 
 The purpose of the camera is to create a transformation matrix that changes the way at sprite batch is rendered.
