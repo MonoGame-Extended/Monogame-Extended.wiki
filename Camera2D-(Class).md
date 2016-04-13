@@ -3,7 +3,8 @@
 >**Namespace:** [MonoGame.Extended](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended-(Namespace))  
 **Inheritance:** Camera2D > Object  
 **Implements:** IMovable, IRotatable  
-[Members](#members)  
+
+>[Members](#members)  
 [Methods](#methods)  
 [Member Detail](#member-detail)  
 [Constructor Detail](#constructor-detail)  
