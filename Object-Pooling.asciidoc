@@ -3,7 +3,7 @@ Object pooling is an optimization pattern. It's used to improve performance, in 
 [IMPORTANT]
 ===============================
 .Always profile the game for performance problems!
-Using a `Pool` without first profiling for the need of one may result in a *decrease* in performance in certain cases. If you are unsure, don't use the object pooling pattern.
+Using a `Pool<T>` without first profiling for the need of one may result in a *decrease* in performance in certain cases. If you are unsure, don't use the object pooling pattern.
 ===============================
 
 === Creating a Pool-able Object
