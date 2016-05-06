@@ -1,4 +1,4 @@
-## We need your help writing better documentation!
+## We need your help writing better documentation
  - Good documentation is what separates good open source projects from great ones. 
  - Documentation is a community effort.
  - Even a little bit of documentation is better than none.
