@@ -23,5 +23,4 @@
 
 ## Development
 - [Building from source](Building-MonoGame.Extended-from-source)
-- [MonoGame.Extended Roadmap](MonoGame.Extended-Roadmap)
 - [How to build the MonoGame PCL](How-to-build-the-MonoGame-PCL)
