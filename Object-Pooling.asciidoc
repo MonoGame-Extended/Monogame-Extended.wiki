@@ -25,7 +25,7 @@ private class MyPoolable : IPoolable
     public void Return() 
     {
         // check if this instance has already been returned
-        if (!_returnAction == null) 
+        if (_returnAction != null) 
         {
             // not yet returned, return it now
             _returnAction.Invoke(this);
