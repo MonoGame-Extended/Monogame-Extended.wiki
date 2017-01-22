@@ -16,7 +16,7 @@
 ## Method Detail
 
 <a name="createGridDetail"></a>
-**public static CreateGrid(CollisionWorld world, TiledTileLayer tileLayer)  **  
+**public static CreateGrid(CollisionWorld world, TiledTileLayer tileLayer)**  
 Creates a collision world from a Tiled tile layer
 
 Parameters
