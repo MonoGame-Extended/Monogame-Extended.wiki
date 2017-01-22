@@ -10,14 +10,14 @@
 ## Methods
 
 [public static CreateGrid](#createGridDetail)(CollisionWorld world, TiledTileLayer tileLayer)  
-<sub>Creates a collision world from a Tiled tile layer</sub>
+<sub>Creates a collision grid from a Tiled tile layer</sub>
 
 
 ## Method Detail
 
 <a name="createGridDetail"></a>
 **public static CreateGrid(CollisionWorld world, TiledTileLayer tileLayer)**  
-Creates a collision world from a Tiled tile layer
+Creates a collision grid from a Tiled tile layer
 
 Parameters
 * world - The collision world.
