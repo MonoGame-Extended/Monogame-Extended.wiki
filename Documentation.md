@@ -4,7 +4,7 @@
 MonoGame.Extended.Animations  
 MonoGame.Extended.BitmapFonts  
 MonoGame.Extended.Collections  
-[MonoGame.Extended.Collisions](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended.Collisions-(Namespace))
+[MonoGame.Extended.Collisions](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended.Collisions-(Namespace))  
 MonoGame.Extended.Content  
 MonoGame.Extended.InputListeners  
 MonoGame.Extended.Particles  
