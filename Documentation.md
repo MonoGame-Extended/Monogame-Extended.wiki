@@ -17,7 +17,7 @@ MonoGame.Extended.Timers
 MonoGame.Extended.ViewportAdapters  
 
 MonoGame.Extended.Maps  
-MonoGame.Extended.Maps.Tiled  
+[MonoGame.Extended.Maps.Tiled](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended.Maps.Tiled-(Namespace))  
 
 MonoGame.Extended.Content.Pipeline  
 
