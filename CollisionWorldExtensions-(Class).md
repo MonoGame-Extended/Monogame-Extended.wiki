@@ -4,8 +4,6 @@
 
 >[Methods](#methods)  
 [Method Detail](#method-detail)  
-[Tutorial](#tutorial)  
-[Further Reading](#further-reading)  
 
 ## Methods
 
