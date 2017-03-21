@@ -1,7 +1,7 @@
 # Screen
 
 >[Members](#Members)\
-[Properties](https://github.com/craftworkgames/MonoGame.Extended/wiki/Screen-Class/_edit#properties)\
+[Properties](https://github.com/craftworkgames/MonoGame.Extended/wiki/Screen-Class#properties)\
 [Methods](#Methods)
 
 
