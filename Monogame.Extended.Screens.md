@@ -1,2 +1,2 @@
 ## Monogame.Extended.Screens
-This is documentation about the screens component of Monogame.Extended.
+Namespace for screens related content
