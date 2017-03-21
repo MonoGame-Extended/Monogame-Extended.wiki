@@ -15,7 +15,7 @@ MonoGame.Extended.Sprites
 MonoGame.Extended.TextureAtlases  
 MonoGame.Extended.Timers  
 MonoGame.Extended.ViewportAdapters  
-
+MonoGame.Extended.Screens
 MonoGame.Extended.Maps  
 [MonoGame.Extended.Maps.Tiled](https://github.com/craftworkgames/MonoGame.Extended/wiki/MonoGame.Extended.Maps.Tiled-(Namespace))  
 
