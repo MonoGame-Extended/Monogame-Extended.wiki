@@ -1,2 +1,2 @@
 ## Monogame.Extended.Screens
-Namespace for screens related content
+Namespace for screen-based classes and Interfaces
