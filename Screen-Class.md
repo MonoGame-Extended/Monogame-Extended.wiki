@@ -43,3 +43,6 @@ void Show() - Initializes and makes the screen visible
 
         IsVisible = true;
     }
+
+## Virtual Methods
+The screen class defines the four basic Monogame virtual methods(LoadContent(), UnloadContent(), Update() and Draw()) that should be overridden in its the classes that derive from it.
