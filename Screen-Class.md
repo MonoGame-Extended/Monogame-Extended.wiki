@@ -17,3 +17,10 @@ bool IsVisible - Indicates whether the screen class is visible or not
 
     public bool IsVisible { get; set; }
 ## Methods
+
+void Show<T>() - A method that will hide the current screen using the Hide() methods as well as find the screen that is referenced by the generic T. If found it will initialize it and make it visible. A screen will not be found if it has not been registered in the ScreenComponent Class
+
+    public void Show<T>() where T : Screen
+    {
+        Show<T>(true);
+    }
