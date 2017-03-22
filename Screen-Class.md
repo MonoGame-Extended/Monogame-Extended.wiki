@@ -34,3 +34,12 @@ void Show<T>(bool hideThis) - An overloaded method that accepts a Boolean parame
         if (hideThis)
             Hide();
     }
+void Show() - Initializes and makes the screen visible
+
+    public void Show()
+    {
+        if (!IsInitialized)
+            Initialize();
+
+        IsVisible = true;
+    }
