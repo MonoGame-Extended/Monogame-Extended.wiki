@@ -24,3 +24,13 @@ void Show<T>() - A method that will hide the current screen using the Hide() met
     {
         Show<T>(true);
     }
+void Show<T>(bool hideThis) - An overloaded method that accepts a Boolean parameter. If true it will hide the screen and if false it will not hide the current screen.
+
+    public void Show<T>(bool hideThis) where T : Screen
+    {
+        var screen = FindScreen<T>();
+        screen.Show();
+
+        if (hideThis)
+            Hide();
+    }
