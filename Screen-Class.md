@@ -7,5 +7,7 @@
 
 ## Members
 ## Properties
+[IScreenManager](https://github.com/craftworkgames/MonoGame.Extended/wiki/Monogame.Extended.Screens.IScreenManager) ScreenManager
 
+    public IScreenManager ScreenManager { get; internal set; }
 ## Methods
