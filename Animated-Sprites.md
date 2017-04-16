@@ -1,6 +1,6 @@
 With Textures and Sprites we can import Sprite Sheets, collections of maped images paced on one same file, and draw them on screen through SpriteBatch like any other object on our game. Lets see how add "movement" on these sprites using the SpriteSheetAnimation classes from Animations.SpriteSheets package.
 
-#Starting choosing what to animate
+# Starting choosing what to animate
 So lets add a simple character and some sprites to simulate movement, we will need a pair of files here:
 The Image file with all the sprites combined in a Map
 
