@@ -3,8 +3,9 @@ With Textures and Sprites we can import Sprite Sheets, collections of maped imag
 #Starting choosing what to animate
 So lets add a simple character and some sprites to simulate movement, we will need a pair of files here:
 The Image file with all the sprites combined in a Map
-![](http://imgur.com/a/ijzah)
+![](http://i.imgur.com/gVfkoF2.png)
 And an xml describing the coordenates and size of each sprite within the map
+
 `    <?xml version="1.0" encoding="utf-8" ?>
     <XnaContent>
     <Asset Type="System.Collections.Generic.Dictionary[System.String, Microsoft.Xna.Framework.Rectangle]">	
