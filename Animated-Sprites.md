@@ -6,7 +6,9 @@ The Image file with all the sprites combined in a Map
 
 And an xml describing the coordenates and size of each sprite within the map
     <?xml version="1.0" encoding="utf-8" ?>
-<XnaContent>
-<Asset Type="System.Collections.Generic.Dictionary[System.String, Microsoft.Xna.Framework.Rectangle]">	
+    <XnaContent>
+    <Asset Type="System.Collections.Generic.Dictionary[System.String, Microsoft.Xna.Framework.Rectangle]">	
 	<Item><Key>33155_001.png</Key><Value>34 401 31 32</Value></Item>
 	<Item><Key>33155_002.png</Key><Value>370 349 17 29</Value></Item>
+    </Asset>
+    </XnaContent>
