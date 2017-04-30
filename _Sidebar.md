@@ -10,6 +10,7 @@
 * **Tutorials**
   * [BitmapFonts using the BMFont tool](BitmapFonts-using-the-BMFont-tool)
   * [Object Pooling](Object-Pooling)
+  * [TextureAtlas Sprite Animation](Animated-Sprites)
 * **[[Documentation]]**
   * [MonoGame.Extended (Namespace)](MonoGame.Extended-(Namespace))
     * [Camera2D (Class)](Camera2D-(Class))
