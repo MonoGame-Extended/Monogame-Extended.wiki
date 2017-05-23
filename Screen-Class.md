@@ -7,13 +7,15 @@
 
 ## Members
 ## Properties
-[IScreenManager](https://github.com/craftworkgames/MonoGame.Extended/wiki/Monogame.Extended.Screens.IScreenManager) ScreenManager
+[IScreenManager](https://github.com/craftworkgames/MonoGame.Extended/wiki/Monogame.Extended.Screens.IScreenManager) ScreenManager - Automatically set to the `ScreenGameComponent` when `ScreenGameComponent.Register` is used to manage the Screen.
 
     public IScreenManager ScreenManager { get; internal set; }
 bool IsInitialized - Indicates whether or not the class has been initialized
 
     public bool IsInitialized { get; private set; }
-bool IsVisible - Indicates whether the screen class is visible or not
+bool IsVisible - Indicates whether the screen class is visible or not.
+
+If IsVisible is `true`, then the Screen will receive `Update` and `Draw` messages.
 
     public bool IsVisible { get; set; }
 ## Methods
